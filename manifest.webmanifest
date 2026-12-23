@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Chronoloop Battle",
+  "short_name": "Chronoloop Battle",
+  "description": "六人のキャラクターが戦う横画面の対戦アクションゲーム",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#100719",
+  "theme_color": "#11061e"
+}
