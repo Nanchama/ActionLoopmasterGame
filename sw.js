@@ -1,5 +1,5 @@
 const CACHE="chronoloop-battle-app";
-const CORE=["./","./index.html"];
+const CORE=["./","./index.html","./manifest.webmanifest"];
 self.addEventListener("install",e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).catch(()=>{}));
   self.skipWaiting();
