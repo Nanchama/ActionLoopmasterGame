@@ -1,1 +1,6 @@
-{"version":"53","size":1006103,"file":"./index.html"}
+{
+  "version": "55",
+  "size": 1010103,
+  "file": "./index.html",
+  "releaseNotes": "PWAホーム画面アイコンを設定"
+}
